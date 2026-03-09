@@ -208,3 +208,9 @@ k_clustering/
 ```
 
 **Data source:** [Telecust1 — Customer Segmentation](https://www.kaggle.com/datasets/prathamtripathi/customersegmentation) (Kaggle)
+
+---
+
+## Related Project
+
+**[Customer Segmentation with Decision Trees](https://github.com/iNoahCodeGuy/Customer_Segmentation_decision_trees)** — applies supervised classification to a similar segmentation problem. Comparing the two projects highlights when labeled data justifies a supervised approach vs. when unsupervised discovery is more appropriate: here, clustering reveals natural structure without relying on predefined categories.
